@@ -14,7 +14,7 @@ Además, el capítulo nos sumerge en la **Ciencia de la Percepción**. Nos expli
 
 Al estandarizar nuestro vocabulario usando modelos como la Esfera o el Árbol de Munsell, eliminamos las conjeturas. Ya no intentamos hacer un "verde más bonito", sino que decidimos hacer un "verde con el mismo tono, un valor más alto y un croma más bajo".
 
-![El Sistema Munsell: El Mapa Tridimensional del Color](/home/cristhian/.gemini/antigravity/brain/f15b189d-b97c-4908-be26-852d07c86adf/munsell_color_sphere_1777921877905.png)
+![El Sistema Munsell: El Mapa Tridimensional del Color](../assets/munsell_color_sphere_1777921877905.png)
 
 ## El "Truco del Pintor"
 

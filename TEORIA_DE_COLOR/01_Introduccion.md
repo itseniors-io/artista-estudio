@@ -10,7 +10,7 @@ El objetivo central de esta obra es servir como un puente. Por un lado, tenemos 
 
 No se trata solo de saber empíricamente que el amarillo y el azul hacen verde. Se trata de entender *por qué* un verde particular se siente melancólico bajo cierta luz y cómo lograr mezclar exactamente el tono que tu mente visualiza en el lienzo. Este libro trata de conectar la cabeza, el corazón y la paleta.
 
-![El puente entre la ciencia y el arte](/home/cristhian/.gemini/antigravity/brain/f15b189d-b97c-4908-be26-852d07c86adf/color_theory_intro_1777921605466.png)
+![El puente entre la ciencia y el arte](../assets/color_theory_intro_1777921605466.png)
 
 ## El "Truco del Pintor"
 
